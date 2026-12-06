@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="ime_yuyan_name">语燕输入法</string>
+    <string name="ime_yuyan_name_debug">语燕输入法</string>
+    <!--设置页面-->
+    <string name="setting_ime_sdk">输入法设置</string>
+    <string name="setting_ime_input">输入设置</string>
+    <string name="setting_ime_other">其他</string>
+    <string name="setting_ime_keyboard">键盘设置</string>
+    <string name="setting_ime_prefixs">侧边栏</string>
+    <string name="theme_select">主题选择</string>
+    <string name="setting_ime_keyboard_show">键盘效果</string>
+    <string name="setting_ime_keyboard_height">键盘调节</string>
+    <string name="ime_settings_voice">语音识别</string>
+    <string name="ime_settings_handwriting">手写设置</string>
+    <string name="keypopup_input_settings">按键气泡</string>
+    <string name="long_press_timeout">按键长按灵敏度</string>
+    <string name="keyboard_mnemonic_show">双拼提示</string>
+    <string name="keyboard_double_input_key">双拼显示完整拼音</string>
+    <string name="keyboard_flower_typeface">花漾字</string>
+    <string name="keyboard_symbol_show">上划选择符号</string>
+    <string name="candidate_size_input_setting">候选词字体大小</string>
+    <string name="candidate_size_small">小</string>
+    <string name="candidate_size_smaller">偏小</string>
+    <string name="candidate_size_standard">标准</string>
+    <string name="candidate_size_larger">偏大</string>
+    <string name="candidate_size_large">大</string>
+    <string name="keyboard_font_bold">键盘字体加粗</string>
+    <string name="keyboard_font_size">键盘字体大小</string>
+    <string name="change_keyboard">切换键盘</string>
+    <string name="chinese_input_setting">中文输入</string>
+    <string name="search_english_cell">英文单词补全</string>
+    <string name="setting_jian_fan">繁体输入</string>
+    <string name="chinese_association">中文联想</string>
+    <string name="chinese_association_date">中文联想显示时间</string>
+    <string name="cn_en_input">中英混输</string>
+    <string name="EnglishInput">英文输入</string>
+    <string name="engish_full_keyboard">数字行</string>
+    <string name="lx17_with_left_prefix">乱序17键盘显示拼音选择</string>
+    <string name="space_auto">英文单词自动追加空格</string>
+    <string name="emoji_setting">表情输入</string>
+    <string name="emoji_input">候选词中显示Emoji表情</string>
+    <string name="symbol_setting">符号输入</string>
+    <string name="symbol_pair_input">成对符号自动匹配</string>
+    <!-- Used by the toggle keys in soft keyboards. -->
+    <string name="cancel">取消</string>
+    <!--键盘设置条目-->
+    <string name="skb_item_settings">设置</string>
+    <string name="skb_item_custom">定制工具栏</string>
+    <!--布局部分文件提取文本-->
+    <string name="paint_thickness">笔画粗细</string>
+    <string name="discern_sensitive">识别灵敏度</string>
+    <string name="keyboard_theme_night">深色模式</string>
+    <!--设置输入法高度-->
+    <string name="setting_ime_keyboard_height_reset">重置</string>
+    <string name="setting_ime_keyboard_height_sure">确认</string>
+    <!--手写模式-->
+    <string name="keyboard_menu_lock_english">锁定英语键盘(下次弹出保持英语模式)</string>
+    <string name="input_methods">输入法</string>
+    <string name="advanced">高级</string>
+    <string name="button_vibration_amplitude">触感强度</string>
+    <string name="clipboard_listening">记录剪贴板历史</string>
+    <string name="clipboard_limit">剪贴板历史记录上限</string>
+    <string name="clipboard_layout_compact_mode">剪贴板布局</string>
+    <string name="clipboard_layout_mode_list">单列布局</string>
+    <string name="clipboard_layout_mode_grid">双列布局</string>
+    <string name="clipboard_layout_mode_flexbox">紧凑布局</string>
+    <string name="clipboard_clear">清空剪贴板</string>
+    <string name="clipboard_empty_ltip">无任何内容</string>
+    <string name="about">关于</string>
+    <string name="feedback">吐槽与反馈</string>
+    <string name="app_version">应用版本</string>
+    <string name="sdk_version">SDK版本</string>
+    <string name="version">版本</string>
+    <string name="build_git_hash">构建哈希</string>
+    <string name="build_time">构建时间</string>
+    <string name="clipboard">剪贴板</string>
+    <string name="full_display_keyboard">全面屏键盘优化</string>
+    <string name="keyboard_full_display_advanced_tip">多功能键盘</string>
+    <string name="keyboard_full_display_normal_tip">普通键盘</string>
+    <string name="keyboard_full_display_key_left">左侧功能键</string>
+    <string name="keyboard_full_display_key_right">右侧功能键</string>
+    <string name="keyboard_full_display_key_center">中间区域</string>
+    <string name="keyboard_full_display_bar_height">优化条高度</string>
+    <string name="phrases">常用语</string>
+    <string name="add_phrases">增加常用语</string>
+    <string name="add_phrases_input_hint">输入常用内容</string>
+    <string name="add_phrases_input_tips">快捷码</string>
+    <string name="keyboard">键盘</string>
+    <string name="keyboard_feedback">按键效果</string>
+    <string name="clipboard_suggestion_timeout">剪贴板提示超时</string>
+    <string name="source_code">源代码</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="privacy_policy_sure">同意</string>
+    <string name="privacy_policy_cancel">拒绝</string>
+    <string name="license">开放许可</string>
+    <string name="github_repo">GitHub 仓库</string>
+    <string name="reset">重置</string>
+    <string name="theme">主题</string>
+
+    <string name="sidebar_symbol_pinyin">拼音侧边栏</string>
+    <string name="sidebar_symbol_number">数字侧边栏</string>
+    <string name="more">更多</string>
+    <string name="add">新增</string>
+    <string name="clipboard_suggestion">显示剪贴板提示</string>
+    <string name="system_default">系统默认</string>
+    <string name="num_50">50条</string>
+    <string name="default_">默认</string>
+    <string name="keyboard_one_handed_mod">单手模式</string>
+    <string name="keyboard_one_handed_mod_left">左手模式</string>
+    <string name="keyboard_one_handed_mod_right">右手模式</string>
+    <string name="whether_reset_switch_preference">是否要将此设置重置为默认值？</string>
+    <string name="button_sound_volume">按键音量</string>
+
+    <string name="enable_ime">启用输入法</string>
+    <string name="enable_ime_hint">在“语言和输入法设置”中启用&lt;b>%1$s&lt;/b></string>
+    <string name="select_ime">选择输入法</string>
+    <string name="select_ime_hint">选择&lt;b>%1$s&lt;/b>作为默认输入法</string>
+    <string name="next">下一步</string>
+    <string name="prev">上一步</string>
+    <string name="done">完成</string>
+    <string name="setup_keyboard">请完成键盘设置</string>
+    <string name="setup_channel">设置向导</string>
+    <string name="number_500_ms">500毫秒</string>
+    <string name="number_400_ms">400毫秒</string>
+
+    <string name="new_theme">新增主题</string>
+
+    <string name="follow_system_day_night_theme">跟随系统夜间模式</string>
+    <string name="follow_system_day_night_theme_summary">覆盖手动主题选择</string>
+    <string name="light_mode_theme">亮色模式主题</string>
+    <string name="dark_mode_theme">暗色模式主题</string>
+    <string name="key_radius">按键圆角半径</string>
+    <string name="key_border">启用按键边框</string>
+    <string name="brightness">亮度</string>
+    <string name="keyboard_key_margin">按键间距</string>
+    <string name="key_horizontal_margin">按键横向间距</string>
+    <string name="key_vertical_margin">按键纵向间距</string>
+    <string name="configure">配置</string>
+    <string name="choose_image">选择图片…</string>
+    <string name="dark_keys">暗色按键</string>
+    <string name="recrop_image">重新裁剪图片</string>
+    <string name="duplicate_builtin_theme">复制内置主题…</string>
+    <string name="theme_message_follow_system_day_night_mode_enabled">“跟随系统夜间模式”已启用，不能手动更换主题。</string>
+    <string name="disable_it">禁用跟随系统</string>
+    <string name="import_error">导入错误</string>
+
+    <string name="edit_theme">编辑主题</string>
+    <string name="loading">加载中</string>
+    <string name="please_wait">请稍候…</string>
+
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="delete_theme">删除主题</string>
+    <string name="delete_theme_msg">确定要删除主题“%1$s”吗？</string>
+
+    <string name="keyboard_name_t9">中文9键</string>
+    <string name="keyboard_name_cn26">拼音全键</string>
+    <string name="keyboard_name_hand">手写输入</string>
+    <string name="keyboard_name_stroke">笔画键盘</string>
+    <string name="double_pinyin_schema_mode">双拼方案</string>
+    <string name="double_pinyin_flypy_plus">小鹤双拼</string>
+    <string name="double_pinyin_natural">自然码双拼</string>
+    <string name="double_pinyin_abc">智能ABC</string>
+    <string name="double_pinyin_mspy">微软双拼</string>
+    <string name="double_pinyin_sougou">搜狗双拼</string>
+    <string name="double_pinyin_ziguang">紫光双拼</string>
+
+    <string name="keyboard_name_pinyin_lx_17">乱序17</string>
+    <string name="keyboard_iv_menu_close">关闭键盘</string>
+    <string name="space_swipe_move_cursor">滑动空格键移动光标</string>
+    <string name="swipe_move_cursor_speed">触发移动光标所需距离</string>
+    <string name="keyboard_menu_float">悬浮键盘</string>
+
+    <string name="emoticons">颜文字</string>
+
+    <string name="skb_prefix_show_tips">显示内容</string>
+    <string name="skb_prefix_commit_tips">上屏内容</string>
+    <string name="skb_prefix_sort_tips">长按排序\n(左滑删除)</string>
+    <string name="dialog_tips_title">提示</string>
+    <string name="app_build_timeout_30">距离该版本已超30天，为保证体验，建议下载最新版本。</string>
+    <string name="app_build_timeout_60">距离该版本已超60天，为保证体验，您需下载最新版本。</string>
+    <string name="go_download_github">Github下载</string>
+    <string name="go_download_gitee">Gitee下载</string>
+    <string name="go_download_appstore">应用商店</string>
+
+    <string name="keyboard_symbol_slide_up_mod">上划输入灵敏度</string>
+    <string name="keyboard_symbol_slide_up_short">易触发</string>
+    <string name="keyboard_symbol_slide_up_medium">标准</string>
+    <string name="keyboard_symbol_slide_up_long">难触发</string>
+
+    <string name="ime_hide_icon">隐藏应用图标</string>
+    <string name="ime_hide_icon_tips">启动器不显示图标，部分机型无效</string>
+
+    <string name="setting_privacy_mode">隐私模式</string>
+    <string name="setting_privacy_mode_normal">正常</string>
+    <string name="setting_privacy_mode_privacy">隐私</string>
+    <string name="setting_privacy_mode_incognito">无痕</string>
+    <string name="setting_privacy_mode_summary_normal">完整功能</string>
+    <string name="setting_privacy_mode_summary_privacy">停止自造词与词频，清除记录</string>
+    <string name="setting_privacy_mode_summary_incognito">隐私模式，剪切板、常用语禁用并清除</string>
+
+    <string name="half_width_symbols_tips">区分半角符号提示</string>
+    <string name="half_width_symbols_tips_all">全部</string>
+    <string name="half_width_symbols_tips_only_used">仅常用</string>
+    <string name="half_width_symbols_tips_none">不显示</string>
+
+    <string name="ic_rotate_left_24">逆时针旋转</string>
+    <string name="ic_rotate_right_24">旋转</string>
+    <string name="crop_image_menu_crop">裁剪</string>
+    <string name="ic_flip_24">翻转</string>
+    <string name="ic_flip_24_horizontally">水平翻转</string>
+    <string name="ic_flip_24_vertically">垂直翻转</string>
+    <string name="pick_image_chooser_title">选择来源</string>
+    <string name="pick_image_camera">相机</string>
+    <string name="pick_image_gallery">图库</string>
+
+    <string name="x_recycler_data_empty">暂时没有数据</string>
+    <string name="x_recycler_more_not">没有更多数据啦</string>
+    <string name="x_recycler_click_load_more">点击加载更多</string>
+    <string name="x_recycler_load_error">加载出错啦，请稍后重试</string>
+    <string name="x_recycler_load_more_message">正在加载更多数据，请稍后</string>
+    <string name="lock_view">锁定键盘</string>
+    <string name="menu_text_edit">文本编辑</string>
+    <string name="export_user_data">导出用户数据</string>
+    <string name="import_user_data">导入用户数据</string>
+    <string name="app_log">日志</string>
+    <string name="export_crash_log">导出崩溃日志</string>
+    <string name="exception_user_data_filename">文件的拓展名不是备份数据</string>
+    <string name="exception_user_data_metadata">找不到用户数据的元数据</string>
+    <string name="user_data_imported">已导入数据，请重启</string>
+    <string name="confirm_import_user_data">导入用户数据会覆盖本地设置与输入历史，并且在重启应用后才能生效。继续吗？</string>
+    <string name="restart_channel">应用重启</string>
+    <string name="restart_notify_msg">应用已被重启，点击此处打开</string>
+
+    <string name="keyboard_style_mod">键盘风格</string>
+    <string name="keyboard_style_mod_yuyan">默认</string>
+    <string name="keyboard_style_mod_google">谷歌</string>
+    <string name="keyboard_style_mod_samsung">三星</string>
+
+    <string name="show_virtual_keyboard_with_external">物理键盘显示软键盘（插拔键盘生效）</string>
+
+    <string name="user_dict_candidate_delete_title">删除用户词</string>
+    <string name="user_dict_candidate_delete_message">确定删除“%1$s”吗？删除后该词将不再被自动联想。</string>
+    <string name="user_dict_candidate_not_deletable">系统词库中的词无法删除</string>
+    <string name="user_dict_candidate_deleted">已删除</string>
+</resources>

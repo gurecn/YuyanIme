@@ -1,0 +1,114 @@
+plugins {
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.kotlin.parcelize)
+    alias(libs.plugins.kotlin.serialization)
+}
+
+static def versionNameDate() {
+    return new Date().format("yyyyMMdd.HH", TimeZone.getTimeZone("GMT+8"))
+}
+
+static def getAppGitHead() {
+    return "git rev-parse HEAD".execute().text.trim()
+}
+
+static def getAppBuildTime() {
+    return "git log -1 --pretty=%ai".execute().text.trim()
+}
+
+android {
+    compileSdk = libs.versions.compileSdk.get().toInteger()
+    namespace = 'com.yuyan.imemodule'
+
+    defaultConfig {
+        minSdk = libs.versions.minSdk.get().toInteger()
+        targetSdk = libs.versions.targetSdk.get().toInteger()
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86', 'x86_64'
+        }
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments = [AROUTER_MODULE_NAME: project.getName()]
+            }
+        }
+
+        buildConfigField "String", "versionName", "\"${versionNameDate()}\""
+        buildConfigField "String", "AppCommitHead", "\"${getAppGitHead()}\""
+        buildConfigField "String", "AppBuildTime", "\"${getAppBuildTime()}\""
+    }
+
+    flavorDimensions = ["default"]
+    productFlavors {
+        offline {
+            dimension = "default"
+            buildConfigField "Boolean", "offline", "true"
+        }
+    }
+
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+
+    buildTypes {
+        release {
+            resValue("string", "app_name", "@string/ime_yuyan_name")
+            resValue("drawable", "app_icon", "@drawable/ic_sdk_launcher")
+        }
+        debug {
+            resValue("string", "app_name", "@string/ime_yuyan_name_debug")
+            resValue("drawable", "app_icon", "@drawable/ic_sdk_launcher_debug")
+        }
+    }
+
+    sourceSets {
+        offline {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'])
+    implementation libs.androidx.appcompat
+    implementation libs.androidx.recyclerview
+    implementation libs.androidx.constraintlayout
+    implementation libs.google.material
+    implementation libs.google.flexbox
+    implementation libs.androidx.emoji2
+    implementation libs.androidx.emoji2.views
+    implementation libs.kotlinx.coroutines.core
+    implementation libs.kotlinx.coroutines.android
+    implementation libs.kotlinx.serialization.json
+    implementation libs.androidx.preference.ktx
+    implementation libs.androidx.navigation.fragment.ktx
+    implementation libs.androidx.navigation.ui.ktx
+    implementation libs.splitties.resources
+    implementation libs.splitties.views.dsl.recyclerview
+    implementation libs.splitties.views.dsl.constraintlayout
+    implementation libs.splitties.views.dsl.appcompat
+    implementation libs.androidx.exifinterface
+    implementation libs.androidx.room.runtime
+    implementation libs.androidx.room.ktx
+    ksp libs.androidx.room.compiler
+    androidTestImplementation libs.androidx.test.runner
+}
+
+tasks.register('makeaar', Copy) {
+    from('build/outputs/aar/')
+    into('build/outputs/aar/')
+    include('imeModule-dev-debug.aar')
+    rename('imeModule-dev-debug.aar', 'imesdk_' + versionNameDate() + '.aar')
+}
+
+makeaar.dependsOn(build)

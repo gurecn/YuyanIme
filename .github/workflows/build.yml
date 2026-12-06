@@ -14,7 +14,6 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v5
         with:
-          submodules: true
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up JDK 17

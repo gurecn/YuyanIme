@@ -2,12 +2,14 @@
 .gradle/
 local.properties
 .DS_Store
-build/
+/build/
+/app/build/
+/imesdk/build/
 captures/
 .externalNativeBuild
 .idea/
 *.jks
-keystore/keystore.properties
+/keystore/
 /.kotlin
 *.log
 /gradle/gradle-daemon-jvm.properties

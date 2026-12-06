@@ -54,8 +54,9 @@ android {
             def keystorePassword = System.getenv("RELEASE_STORE_PASSWORD") ?: keystoreProperties.getProperty('storePassword')
             def keyAliasName = System.getenv("RELEASE_KEY_ALIAS") ?: keystoreProperties.getProperty('keyAlias')
             def keyPasswordValue = System.getenv("RELEASE_KEY_PASSWORD") ?: keystoreProperties.getProperty('keyPassword')
-            def keystoreFile = rootProject.file(keystoreFilePath)
-            if (keystoreFile.exists() && keystorePassword && keyAliasName && keyPasswordValue) {
+            // 新克隆没有 keystore/（已 gitignore），此处为空而非路径
+            def keystoreFile = keystoreFilePath ? rootProject.file(keystoreFilePath) : null
+            if (keystoreFile?.exists() && keystorePassword && keyAliasName && keyPasswordValue) {
                 storeFile = keystoreFile
                 storePassword = keystorePassword
                 keyAlias = keyAliasName
@@ -82,7 +83,10 @@ android {
         }
         debug {
             applicationIdSuffix = ".debug"
-            signingConfig = signingConfigs.release
+            // 没有本地 keystore 时不绑定签名配置，退回 AGP 默认 debug keystore
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig = signingConfigs.release
+            }
         }
     }
 
