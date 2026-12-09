@@ -11,13 +11,13 @@
 
 | 平台 | 包名 | 形态 | 仓库 |
 |---|---|---|---|
-| Android | `com.yuyan.pinyin` | 输入法服务 | [gurecn/YuyanIme](https://github.com/gurecn/YuyanIme)（本仓库） |
+| Android | `com.yuyan.pinyin` | 输入法服务 | [gurecn/YuyanIme-android](https://github.com/gurecn/YuyanIme-android)（本仓库） |
 | iOS | `com.yuyan.pinyin` | 主应用 + 键盘扩展 | [gurecn/YuyanIme-iOS](https://github.com/gurecn/YuyanIme-iOS) |
 | HarmonyOS | `com.yuyan.pinyin.hm` | 输入法定制扩展 | [gurecn/YuyanIme-ohos](https://github.com/gurecn/YuyanIme-ohos) |
 
 ## 安装
 
-- 直接下载安装包：[GitHub Releases](https://github.com/gurecn/YuyanIme/releases)，国内可用 [Gitee Releases](https://gitee.com/gurecn/YuyanIme/releases)。
+- 直接下载安装包：[GitHub Releases](https://github.com/gurecn/YuyanIme-android/releases)，国内可用 [Gitee Releases](https://gitee.com/gurecn/YuyanIme-android/releases)。
 - 应用市场：华为应用市场**上架后更新**，Google Play**上架后更新**。
 
 扫码下载：
@@ -64,13 +64,13 @@ Gradle 侧两个模块：`:app` 依赖 `:imesdk`（见 `settings.gradle`）。
 ### 命令行
 
 ```sh
-git clone git@github.com:gurecn/YuyanIme.git
-cd YuyanIme
+git clone git@github.com:gurecn/YuyanIme-android.git
+cd YuyanIme-android
 export ANDROID_HOME=~/Library/Android/sdk   # Windows 改成自己的 SDK 路径
-./gradlew assembleOfflineDebug
+./gradlew assembleDebug
 ```
 
-产物在 `app/build/outputs/apk/offline/debug/yuyanIme_<构建时间>_debug.apk`。未配置签名材料时，debug 变体使用 AGP 自带的调试证书，可直接安装调试。
+产物在 `app/build/outputs/apk/debug/yuyanIme_<versionCode>_debug.apk`。未配置签名材料时，debug 变体使用 AGP 自带的调试证书，可直接安装调试。
 
 ### Android Studio
 
@@ -120,9 +120,9 @@ keyPassword=testPassword
 
 ## 反馈与联系
 
-遇到问题欢迎提 [issue](https://github.com/gurecn/YuyanIme/issues)、应用内反馈或邮件：<gurecn@163.com>。  
+遇到问题欢迎提 [issue](https://github.com/gurecn/YuyanIme-android/issues)、应用内反馈或邮件：<gurecn@163.com>。  
 更多资源：<https://github.com/gurecn>
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=gurecn/YuyanIme&type=Date)](https://star-history.com/#gurecn/YuyanIme&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=gurecn/YuyanIme-android&type=Date)](https://star-history.com/#gurecn/YuyanIme-android&Date)

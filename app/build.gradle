@@ -70,13 +70,6 @@ android {
         }
     }
 
-    flavorDimensions = ["default"]
-    productFlavors {
-        offline {
-            dimension = "default"
-        }
-    }
-
     buildTypes {
         release {
             minifyEnabled = true

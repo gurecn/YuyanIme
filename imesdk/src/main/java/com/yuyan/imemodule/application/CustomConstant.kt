@@ -16,9 +16,9 @@ object CustomConstant {
     const val SCHEMA_ZH_STROKE = "stroke" // 五笔画
     const val CURRENT_RIME_DICT_DATA_VERSIOM = 20261210
     const val CURRENT_HANDWRITING_MODEL_VERSION = 20261105
-    const val YUYAN_IME_REPO = "https://github.com/gurecn/YuyanIme"
+    const val YUYAN_IME_REPO = "https://github.com/gurecn/YuyanIme-android"
     const val LICENSE_URL = "https://opensource.org/license/bsd-3-clause"
-    const val FEEDBACK_TXC_REPO = "https://github.com/gurecn/YuyanIme/issues"
+    const val FEEDBACK_TXC_REPO = "https://github.com/gurecn/YuyanIme-android/issues"
 
     // 花漾字状态
     var flowerTypeface = FlowerTypefaceMode.Disabled

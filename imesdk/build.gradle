@@ -42,14 +42,6 @@ android {
         buildConfigField "String", "AppBuildTime", "\"${getAppBuildTime()}\""
     }
 
-    flavorDimensions = ["default"]
-    productFlavors {
-        offline {
-            dimension = "default"
-            buildConfigField "Boolean", "offline", "true"
-        }
-    }
-
     buildFeatures {
         viewBinding = true
         buildConfig = true
@@ -67,7 +59,7 @@ android {
     }
 
     sourceSets {
-        offline {
+        main {
             jniLibs.srcDirs = ['libs']
         }
     }

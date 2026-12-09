@@ -8,7 +8,7 @@ body:
     id: summary
     attributes:
       label: 摘要 / Summary
-      description: 简要描述遇到的问题。请先测试[最新版](https://github.com/gurecn/YuyanIme/releases/latest)有无此问题。 / Briefly describe the bug. Test [Latest](https://github.com/gurecn/YuyanIme/releases/latest) for the bug first.
+      description: 简要描述遇到的问题。请先测试[最新版](https://github.com/gurecn/YuyanIme-android/releases/latest)有无此问题。 / Briefly describe the bug. Test [Latest](https://github.com/gurecn/YuyanIme-android/releases/latest) for the bug first.
     validations:
       required: true
 
