@@ -3,13 +3,16 @@ plugins {
     alias(libs.plugins.kotlin.android)
 }
 
-static def versionCodeDate() {
-    return new Date().format("yyyyMMddHH", TimeZone.getTimeZone("GMT+8"))
+// 版本号由 docs/scripts/release.mjs 写入仓库根部的 version.properties。
+// CI 也可以用 -PappVersionName=... -PappVersionCode=... 覆盖。
+def versionProps = new Properties()
+def versionPropsFile = rootProject.file('version.properties')
+if (versionPropsFile.exists()) {
+    versionPropsFile.withInputStream { versionProps.load(it) }
 }
 
-static def versionNameDate() {
-    return new Date().format("yyyyMMdd.HH", TimeZone.getTimeZone("GMT+8"))
-}
+def appVersionName = project.findProperty('appVersionName') ?: versionProps.getProperty('versionName', '0.0.0')
+def appVersionCode = (project.findProperty('appVersionCode') ?: versionProps.getProperty('versionCode', '1')).toInteger()
 
 android {
     compileSdk = libs.versions.compileSdk.get().toInteger()
@@ -19,8 +22,8 @@ android {
         applicationId = "com.yuyan.pinyin"
         minSdk = libs.versions.minSdk.get().toInteger()
         targetSdk = libs.versions.targetSdk.get().toInteger()
-        versionCode = Integer.valueOf(versionCodeDate())
-        versionName = versionNameDate()
+        versionCode = appVersionCode
+        versionName = appVersionName
         testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
         ndk {
             abiFilters 'arm64-v8a', 'armeabi-v7a'
@@ -97,7 +100,7 @@ android {
     androidComponents {
         onVariants(selector().all()) { variant ->
             variant.outputs.forEach { output ->
-                output.outputFileName.set("yuyanIme_${versionCodeDate()}_${variant.buildType}.apk")
+                output.outputFileName.set("yuyanIme_${appVersionCode}_${variant.buildType}.apk")
             }
         }
     }
