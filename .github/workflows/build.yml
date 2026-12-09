@@ -43,7 +43,6 @@ jobs:
         with:
           files: |
             app/build/outputs/apk/offline/release/*.apk
-            app/build/outputs/apk/offline/debug/*.apk
           generate_release_notes: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
